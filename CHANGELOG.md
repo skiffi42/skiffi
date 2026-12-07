@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.3 — 2026-12-08
+- Hardened backend sync — stricter request validation
+- Fixed copilot reconnect loop after network drop
+- Stability improvements on Windows 11 24H2
+
 ## v1.4.2 — 2026-12-05
 - Fixed a crash on launch when the system proxy was unreachable
 - Improved copilot latency on slow connections

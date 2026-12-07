@@ -21,11 +21,11 @@ Copilot first, execution second — that's the whole design.
 
 ## Download
 
-**Latest release: [`v1.4.2`](../../releases/latest)**
+**Latest release: [`v1.4.3`](../../releases/latest)**
 
 | Asset | OS | Notes |
 |---|---|---|
-| `SKIFFI-v1.4.2-win-x64.exe` | Windows 10/11 x64 | Portable build — just run it |
+| `SKIFFI-v1.4.3-win-x64.exe` | Windows 10/11 x64 | Portable build — just run it |
 
 Free trial for every user — invite key required (see below).
 
@@ -53,7 +53,7 @@ Free trial for every user — invite key required (see below).
 
 ## Quick start
 
-1. Download `SKIFFI-v1.4.2-win-x64.exe` from [Releases](../../releases).
+1. Download `SKIFFI-v1.4.3-win-x64.exe` from [Releases](../../releases).
 2. Run it — the app asks for an invite key (get one via [**@skiffter**](https://t.me/skiffter)).
 3. Link an exchange account (optional — read-only copilot mode works fine
    without it).
