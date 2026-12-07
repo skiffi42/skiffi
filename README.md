@@ -32,8 +32,10 @@ Free trial for every user — invite key required (see below).
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshot.png" width="420" alt="SKIFFI login">
-  <img src="docs/dashboard.png" width="420" alt="SKIFFI copilot">
+  <img src="docs/screenshot.png" width="410" alt="SKIFFI login">
+  <img src="docs/dashboard.png" width="410" alt="Markets + copilot"><br>
+  <img src="docs/asset.png" width="410" alt="Asset view">
+  <img src="docs/settings.png" width="410" alt="Settings">
 </p>
 
 ## Features
