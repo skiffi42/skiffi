@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/windows.png" width="64" alt="Windows"><br>
+  <img src="docs/logo.svg" width="72" alt="SKIFFI logo"><br>
   <b>S K I F F I</b>
 </p>
 
@@ -25,7 +25,7 @@ Copilot first, execution second — that's the whole design.
 
 | Asset | OS | Notes |
 |---|---|---|
-| `SKIFFI-v1.4.2-win-x64.exe` | Windows 10/11 x64 | Portable build — just run it |
+| `SKIFFI-v1.4.2-win-x64.exe` | <img src="docs/windows.png" width="16" valign="middle"> Windows 10/11 x64 | Portable build — just run it |
 
 Free trial for every user — invite key required (see below).
 
