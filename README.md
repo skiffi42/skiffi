@@ -48,13 +48,13 @@ Free trial for every user — invite key required (see below).
   drafted orders. *Every order still needs your confirm — always.*
 - **Markets feed** — live pairs with price, % change and momentum rank.
 - **Invite-key access** — closed beta, keys are handed out manually:
-  **Telegram @skiffter**
+  [**Telegram**](https://t.me/skiffter)
 - **Free trial** — full access, no card, no deposit.
 
 ## Quick start
 
 1. Download `SKIFFI-v1.4.2-win-x64.exe` from [Releases](../../releases).
-2. Run it — the app asks for an invite key (get one via **@skiffter**).
+2. Run it — the app asks for an invite key (get one via [**@skiffter**](https://t.me/skiffter)).
 3. Link an exchange account (optional — read-only copilot mode works fine
    without it).
 4. Open **Markets**, pick a pair, ask the copilot anything.

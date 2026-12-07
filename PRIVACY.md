@@ -37,4 +37,4 @@ and nothing else.
 
 ## Contact
 
-Questions — Telegram **@skiffter**.
+Questions — Telegram [**@skiffter**](https://t.me/skiffter).
